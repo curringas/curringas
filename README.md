@@ -28,7 +28,7 @@ A lo largo de mi trayectoria he desarrollado y formado parte de muchos proyectos
 | [PayTrack](https://paytrack.cloud) | SaaS de facturación y liquidaciones para estancos y vending | PHP, Metronic |
 | [Granada es Noticia](https://www.granadaesnoticia.com) | Diario digital con backoffice propio | Laravel 11, PHP, JavaScript |
 | [Granada en Juego](https://www.granadaenjuego.com) | Periódico deportivo digital de Granada, con la misma plataforma y backoffice | Laravel 11, PHP, JavaScript |
-| [Aquarium Dani](https://aquariumdani.com) | Tienda online que también funciona como TPV de la tienda física | PrestaShop 8.2 |
+| [Aquarium Dani](https://aquariumdani.com) | Tienda virtual con módulo integrado de punto de venta local (TPV) | PrestaShop 8.2 |
 | [David Reinoso](https://davidreinoso.com) | Web de autor con diseño editorial | WordPress |
 
 ## Stack
