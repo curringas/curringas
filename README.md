@@ -4,13 +4,19 @@ Project Manager y desarrollador full stack en Córdoba. Desarrollo webs y aplica
 
 Desde 2025 trabajo como programador y jefe de proyectos de plataformas SaaS y de las apps móviles de sus usuarios. Antes fundé Cubiertas MTB, un ecommerce con desarrollo propio que se vendió en 2017 al grupo francés Lecyclo, y cofundé Palabrea, una empresa de desarrollo web y apps.
 
-## Proyecto destacado
+## Proyectos destacados
 
 **[MotoCiudad](https://github.com/curringas/motociudad)** · [motociudad.com](https://motociudad.com) · [Google Play](https://play.google.com/store/apps/details?id=com.motociudad.app)
 
 App para iOS, Android y web para encontrar, proponer y verificar parkings de moto, con una comunidad gamificada. Verificación in situ con GPS y foto, IA para comprobar la veracidad de las propuestas y moderar los comentarios, y panel de administración. Proyecto final del máster AI4Devs, desarrollado con agentes de IA, skills propias, servidores MCP, hooks, TDD y Spec Driven Development.
 
 React Native + Expo · TypeScript · Supabase (PostgreSQL, PostGIS, Edge Functions) · Vitest, Playwright, Maestro, pgTAP · GitHub Actions + EAS
+
+**[Alinea](https://github.com/curringas/alinea)** · [alinea.palabrea.com](https://alinea.palabrea.com) · código abierto (GPL‑3.0)
+
+App de escritorio para Windows y Mac que ayuda a alinear enlaces inalámbricos punto a punto de cualquier marca guiándose por el sonido, pensada para quien no sabe de redes. Encuentra las antenas, reconoce la marca y pita más rápido cuanto mejor es la señal, en el ordenador o en el móvil mediante un QR. Las marcas se describen como «recetas» en un catálogo firmado que se actualiza solo, y la app puede grabar el panel web de una antena desconocida, sin contraseñas ni IPs, para añadirla. Proyecto sin ánimo de lucro, desarrollado con agentes de IA.
+
+Go · Swift · WebView2 · PHP · GitHub Actions
 
 ## Otros proyectos
 
@@ -26,7 +32,7 @@ A lo largo de mi trayectoria he desarrollado y formado parte de muchos proyectos
 
 ## Stack
 
-- **Backend:** PHP, Laravel, APIs REST y contratos de API (OpenAPI), MySQL, PostgreSQL, Supabase, Strapi
+- **Backend:** PHP, Laravel, Go, APIs REST y contratos de API (OpenAPI), MySQL, PostgreSQL, Supabase, Strapi
 - **Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap
 - **Móvil:** React Native, Expo, Firebase
 - **CMS y ecommerce:** PrestaShop, WordPress, Shopify
