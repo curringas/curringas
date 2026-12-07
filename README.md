@@ -31,6 +31,8 @@ A lo largo de mi trayectoria he desarrollado y formado parte de muchos proyectos
 | [Aquarium Dani](https://aquariumdani.com) | Tienda virtual con módulo integrado de punto de venta local (TPV) | PrestaShop 8.2 |
 | [David Reinoso](https://davidreinoso.com) | Web de autor con diseño editorial | WordPress |
 
+Y muchos más que he dirigido o programado, pero que son propiedad de las empresas en las que he trabajado.
+
 ## Stack
 
 - **Backend:** PHP, Laravel, Go, APIs REST y contratos de API (OpenAPI), MySQL, PostgreSQL, Supabase, Strapi
