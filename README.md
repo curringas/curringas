@@ -14,7 +14,7 @@ React Native + Expo · TypeScript · Supabase (PostgreSQL, PostGIS, Edge Functio
 
 **[Alinea](https://github.com/curringas/alinea)** · [alinea.palabrea.com](https://alinea.palabrea.com) · código abierto (GPL‑3.0)
 
-App de escritorio para Windows y Mac que ayuda a alinear enlaces inalámbricos punto a punto de cualquier marca guiándose por el sonido, pensada para quien no sabe de redes. Encuentra las antenas, reconoce la marca y pita más rápido cuanto mejor es la señal, en el ordenador o en el móvil mediante un QR. Las marcas se describen como «recetas» en un catálogo firmado que se actualiza solo, y la app puede grabar el panel web de una antena desconocida, sin contraseñas ni IPs, para añadirla. Proyecto sin ánimo de lucro, desarrollado con agentes de IA.
+App de escritorio para Windows y Mac que ayuda a alinear enlaces inalámbricos punto a punto de cualquier marca guiándose por el sonido, pensada para quien no sabe de redes. Encuentra las antenas, reconoce la marca y pita más rápido cuanto mejor es la señal, en el ordenador o en el móvil mediante un QR. Las marcas se describen como «recetas» en un catálogo firmado que se actualiza solo, y la app puede grabar el panel web de una antena desconocida, sin contraseñas ni IPs, para añadirla. Proyecto sin ánimo de lucro.
 
 Go · Swift · WebView2 · PHP · GitHub Actions
 
