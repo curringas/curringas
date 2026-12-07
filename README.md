@@ -31,7 +31,7 @@ A lo largo de mi trayectoria he desarrollado y formado parte de muchos proyectos
 | [Aquarium Dani](https://aquariumdani.com) | Tienda virtual con módulo integrado de punto de venta local (TPV) | PrestaShop 8.2 |
 | [David Reinoso](https://davidreinoso.com) | Web de autor con diseño editorial | WordPress |
 
-Y muchos más que he dirigido o programado, pero que son propiedad de las empresas en las que he trabajado.
+Son solo una muestra. Además, como jefe de proyecto o como programador, he sacado adelante muchos otros para las empresas en las que he trabajado y para sus clientes: plataformas SaaS, apps móviles, tiendas online y webs, desde el análisis y el diseño hasta la puesta en producción y el mantenimiento. No los enlazo porque pertenecen a esas empresas, pero estaré encantado de contarlos con detalle.
 
 ## Stack
 
